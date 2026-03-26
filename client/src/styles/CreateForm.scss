@@ -1,0 +1,132 @@
+@import './variables';
+
+.editor-container {
+  max-width: 770px;
+  margin: 40px auto;
+  padding: 0 10px;
+
+  .header-section {
+    background: $white;
+    padding: 24px;
+    border-radius: 8px;
+    border-top: 10px solid $primary-purple;
+    box-shadow: $shadow;
+    margin-bottom: 20px;
+
+    .title-input {
+      font-size: 32px;
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid $border-color;
+      outline: none;
+      margin-bottom: 15px;
+      padding: 5px 0;
+      &:focus { border-bottom: 2px solid $primary-purple; }
+    }
+
+    .desc-input {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #eee;
+      outline: none;
+      font-size: 14px;
+      resize: none;
+      &:focus { border-bottom: 1px solid $border-color; }
+    }
+  }
+
+  .question-block {
+    background: $white;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid $border-color;
+    box-shadow: $shadow;
+    position: relative;
+    transition: all 0.3s;
+
+    &:focus-within {
+      border-left: 6px solid #4285f4;
+    }
+
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 12px;
+      color: $text-secondary;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .q-label-input {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      background: #f8f9fa;
+      border: none;
+      border-bottom: 1px solid $border-color;
+      margin-bottom: 20px;
+      &:focus { outline: none; background: #eee; }
+    }
+  }
+
+  .options-container {
+    padding-left: 10px;
+    
+    .option-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+
+      .icon-placeholder {
+        width: 18px;
+        height: 18px;
+        border: 2px solid #bdc1c6;
+        &.circle { border-radius: 50%; }
+        &.square { border-radius: 2px; }
+      }
+
+      input {
+        flex: 1;
+        border: none;
+        border-bottom: 1px solid transparent;
+        padding: 5px;
+        &:focus { outline: none; border-bottom: 1px solid $border-color; }
+      }
+    }
+  }
+
+  .controls-panel {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+    
+    .add-type-btn {
+      background: $white;
+      border: 1px solid $border-color;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s;
+      &:hover { background: #f1f3f4; border-color: $primary-purple; color: $primary-purple; }
+    }
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: $primary-purple;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 1000;
+    cursor: pointer;
+    &:disabled { background: #ccc; cursor: not-allowed; }
+  }
+}
